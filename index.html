@@ -26,6 +26,9 @@ a{color:#056A43}a:hover{color:#03452B}
 .nav a:hover{text-decoration:underline;text-underline-offset:6px}
 a:focus-visible{outline:3px solid #0E2A1F;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.photos{grid-template-columns:1fr}}
 @media (max-width:640px){.nav a:not(.btn){display:none}#top>div[aria-hidden]{display:none}#top{padding-bottom:64px !important}#who>div,#about>div,#speaking>div,#what-we-do,#how,#book{padding-top:64px !important;padding-bottom:64px !important}section:not([id])>div{padding-top:72px !important;padding-bottom:72px !important}}
 </style>
 </head>
@@ -91,7 +94,7 @@ a:focus-visible{outline:3px solid #0E2A1F;outline-offset:3px}
 <p style="margin: 0; max-width: 36em; color: #2F4439">She has spoken at The Wellington School and Ohio State Fisher College of Business.</p>
 <a href="mailto:readysuite@gmail.com?subject=Speaking%20request" style="padding: 10px 0; text-underline-offset: 6px">Invite Danielle to speak</a>
 </div>
-<div style="flex: 1 1 100%; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
+<div class="photos" style="flex: 1 1 100%; min-width: 0; display: grid; gap: 16px">
 <img src="img/leadership-session-students.jpg" alt="Danielle leading a leadership session with college students" width="1000" height="667" loading="lazy" style="width: 100%; height: 300px; object-fit: cover; object-position: 50% 40%; border-radius: 6px; display: block">
 <img src="img/school-auditorium-talk.jpg" alt="Danielle speaking to students in a school auditorium" width="750" height="1000" loading="lazy" style="width: 100%; height: 300px; object-fit: cover; object-position: 50% 30%; border-radius: 6px; display: block">
 <img src="img/leadership-talk.jpg" alt="Danielle speaking at a leadership session" width="667" height="1000" loading="lazy" style="width: 100%; height: 300px; object-fit: cover; object-position: 50% 30%; border-radius: 6px; display: block">
